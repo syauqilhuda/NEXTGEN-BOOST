@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="NEXTGEN-BOOST menyediakan layanan joki Mobile Legends dengan proses pemesanan mudah melalui WhatsApp."
+    />
+    <title>NEXTGEN-BOOST | Jasa Joki Mobile Legends</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar utama -->
+    <header class="site-header" id="home">
+      <nav class="navbar container" aria-label="Navigasi utama">
+        <a class="brand" href="#home" aria-label="NEXTGEN-BOOST - Home">
+          <span class="brand-mark">N</span>
+          <span class="brand-name">NEXTGEN<b>BOOST</b></span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Buka menu"
+          aria-expanded="false"
+          aria-controls="navMenu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+
+        <div class="nav-menu" id="navMenu">
+          <a href="#home">Home</a>
+          <a href="#layanan">Layanan</a>
+          <a href="#harga">Harga</a>
+          <a href="#cara-order">Cara Order</a>
+          <a href="#kontak">Kontak</a>
+          <a
+            class="btn btn-gold nav-cta"
+            href="#"
+            data-order="Konsultasi layanan"
+            >Pesan Sekarang</a
+          >
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero section -->
+      <section class="hero">
+        <div class="hero-glow"></div>
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow"><span></span> MOBILE LEGENDS BOOSTING SERVICE</p>
+            <h1>TINGKATKAN RANK,<br /><span>RAIH KEMENANGAN!</span></h1>
+            <p class="hero-description">
+              Percayakan push rank Mobile Legends kamu bersama
+              <strong>NEXTGEN-BOOST</strong>. Nikmati layanan joki dengan harga
+              terjangkau dan proses pemesanan yang mudah.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-gold" href="#" data-order="Konsultasi layanan"
+                >Pesan Sekarang <span>↗</span></a
+              >
+              <a class="btn btn-outline" href="#layanan"
+                >Lihat Layanan <span>⌄</span></a
+              >
+            </div>
+            <div class="hero-note">
+              <span class="live-dot"></span> Pemesanan mudah melalui WhatsApp
+            </div>
+          </div>
+          <div
+            class="hero-art"
+            role="img"
+            aria-label="Ilustrasi karakter fantasi esports bernuansa hitam dan emas"
+          ></div>
+        </div>
+        <div class="hero-bottom-line"></div>
+      </section>
+
+      <!-- Keunggulan -->
+      <section class="benefits-section">
+        <div class="container benefits-grid">
+          <article class="benefit">
+            <span class="benefit-icon">↯</span>
+            <div>
+              <h3>Pemesanan Mudah</h3>
+              <p>Proses cepat dan simpel</p>
+            </div>
+          </article>
+          <article class="benefit">
+            <span class="benefit-icon">✓</span>
+            <div>
+              <h3>Harga Terjangkau</h3>
+              <p>Harga bersahabat</p>
+            </div>
+          </article>
+          <article class="benefit">
+            <span class="benefit-icon">★</span>
+            <div>
+              <h3>Pilihan Layanan Lengkap</h3>
+              <p>Sesuai kebutuhan push rank</p>
+            </div>
+          </article>
+          <article class="benefit">
+            <span class="benefit-icon">◉</span>
+            <div>
+              <h3>Pelayanan Responsif</h3>
+              <p>Siap membantu pelanggan</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Daftar layanan -->
+      <section class="section services-section" id="layanan">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">PILIH SESUAI KEBUTUHANMU</p>
+              <h2>LAYANAN <span>JOKI</span></h2>
+            </div>
+            <p>Temukan layanan terbaik untuk perjalanan rank kamu.</p>
+          </div>
+          <div class="services-grid" id="servicesGrid"></div>
+        </div>
+      </section>
+
+      <!-- Daftar harga -->
+      <section class="section pricing-section" id="harga">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">TRANSPARAN DAN MUDAH DIPAHAMI</p>
+              <h2>DAFTAR <span>HARGA</span></h2>
+            </div>
+            <p>Estimasi biaya berdasarkan rank tujuan.</p>
+          </div>
+          <div class="price-panel">
+            <div class="price-intro">
+              <span class="price-crown">♛</span>
+              <h3>Estimasi Harga<br /><span>Push Rank</span></h3>
+              <p>
+                Pilih target rank dan konsultasikan detail akunmu dengan admin.
+              </p>
+              <small
+                >Harga dapat berubah sesuai kondisi rank, bintang, dan tingkat
+                kesulitan.</small
+              >
+            </div>
+            <div class="price-list-wrap">
+              <div class="price-list" id="priceList"></div>
+              <p class="price-disclaimer">
+                ⓘ Harga yang ditampilkan merupakan estimasi dan dapat
+                dikonfirmasi kembali kepada admin sebelum pemesanan.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Cara order -->
+      <section class="section order-section" id="cara-order">
+        <div class="container">
+          <div class="section-heading centered">
+            <div>
+              <p class="eyebrow">TIGA LANGKAH MUDAH</p>
+              <h2>CARA <span>ORDER</span></h2>
+            </div>
+            <p>Mulai perjalanan menuju rank impianmu.</p>
+          </div>
+          <div class="steps-grid">
+            <article class="step-card">
+              <span class="step-number">01</span
+              ><span class="step-icon">♜</span>
+              <h3>Pilih Layanan</h3>
+              <p>Pilih layanan joki dan rank tujuan yang kamu inginkan.</p>
+            </article>
+            <article class="step-card">
+              <span class="step-number">02</span
+              ><span class="step-icon">☏</span>
+              <h3>Hubungi Admin</h3>
+              <p>Klik tombol pesan untuk menghubungi admin melalui WhatsApp.</p>
+            </article>
+            <article class="step-card">
+              <span class="step-number">03</span
+              ><span class="step-icon">✓</span>
+              <h3>Konfirmasi Pesanan</h3>
+              <p>Konfirmasi detail pesanan dan harga bersama admin.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Kontak dan WhatsApp -->
+      <section class="section contact-section" id="kontak">
+        <div class="container contact-panel">
+          <div class="contact-copy">
+            <p class="eyebrow">YOUR NEXT RANK STARTS HERE</p>
+            <h2>SIAP PUSH RANK<br /><span>BERSAMA NEXTGEN-BOOST?</span></h2>
+            <p>
+              Jangan tunggu terlalu lama untuk mencapai rank impianmu. Hubungi
+              admin kami dan pilih layanan yang sesuai.
+            </p>
+            <a class="btn btn-gold" href="#" data-order="Konsultasi layanan"
+              >☏ Hubungi Admin via WhatsApp</a
+            >
+          </div>
+          <div class="contact-hours">
+            <span class="hours-icon">◷</span>
+            <h3>Jam Pelayanan</h3>
+            <p id="serviceHours">08.00 – 23.00 WIB</p>
+            <small>Silakan hubungi admin pada jam pelayanan.</small>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a class="brand" href="#home"
+          ><span class="brand-mark">N</span
+          ><span class="brand-name">NEXTGEN<b>BOOST</b></span></a
+        >
+        <p>Push Rank Lebih Mudah, Bersama NEXTGEN-BOOST!</p>
+        <span>© <span id="currentYear"></span> NEXTGEN-BOOST</span>
+      </div>
+    </footer>
+
+    <!-- Tombol WhatsApp mengambang -->
+    <a
+      class="floating-wa"
+      href="#"
+      data-order="Konsultasi layanan"
+      aria-label="Hubungi NEXTGEN-BOOST melalui WhatsApp"
+      >☏</a
+    >
+
+    <script src="script.js"></script>
+  </body>
+</html>
