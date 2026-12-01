@@ -33,8 +33,7 @@ NEXTGEN-BOOST/
 ├── README.md
 │
 └── images/
-    ├── logo.png
-    ├── hero.jpg
+    ├── hero.png
     │
     └── rank/
         ├── warrior.png
